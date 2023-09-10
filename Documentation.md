@@ -39,6 +39,7 @@ npm run build
 ### Run QueryBooster server
 Navigate to the root directory and run the QueryBooster server using Gunicorn:
 ```bash
+cd ..
 gunicorn -w 4 -b 127.0.0.1:8000 'server.server:app'
 ```
 ### Access QueryBooster web interface
